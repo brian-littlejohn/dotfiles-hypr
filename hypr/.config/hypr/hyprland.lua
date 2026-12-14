@@ -671,6 +671,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("nextcloud")
     hl.exec_cmd("otp-tui agent run --on-lock-cmd 'pkill -RTMIN+8 waybar'")
     hl.exec_cmd("udiskie --tray")
+    hl.exec_cmd("systemctl --user start hyprpolkitagent")
 end)
 
 hl.on("config.reloaded", function()
