@@ -602,8 +602,9 @@ hl.config({
     },
     -- https://wiki.hypr.land/Configuring/Variables/#misc
     misc = {
-        force_default_wallpaper = -1, -- Set to 0 or 1 to disable the anime mascot wallpapers
-        disable_hyprland_logo = false, -- If true disables the random hyprland logo / anime girl background. :(
+        force_default_wallpaper = 0, -- Set to 0 or 1 to disable the anime mascot wallpapers
+        disable_hyprland_logo = true, -- If true disables the random hyprland logo / anime girl background. :(
+        background_color = 0x000000, -- Solid black shown before the wallpaper loads
     },
     --############
     --## INPUT ###
